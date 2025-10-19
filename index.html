@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>App de Anúncios</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Tela de Login -->
+  <div id="loginScreen">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Usuário"><br>
+    <input type="password" id="password" placeholder="Senha"><br>
+    <button onclick="login()">Entrar</button>
+  </div>
+
+  <!-- Tela Principal -->
+  <div id="mainScreen" style="display:none;">
+    <h2>Bem-vindo, <span id="userDisplay"></span>!</h2>
+    <p>Pontos: <span id="pontos">0</span></p>
+    <button onclick="assistirAnuncio()">🎥 Assistir Anúncio</button>
+    <button onclick="upgrade()">⬆️ Comprar Upgrade</button>
+    <button onclick="logout()">Sair</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
